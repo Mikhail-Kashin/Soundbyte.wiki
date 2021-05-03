@@ -16,7 +16,8 @@ This web app uses the following API routes to dynamically update the page to cre
 * ```DELETE /api/playlist_song/:playlist_song_id``` removes a specific song from a specific playlist.
 
 
-*** Bonus
+*** 
+# Bonus
 ## Likes
 * ```POST /api/song/:song_id/likes``` adds a like to a song and adds song to a liked page.
 * ```DELETE /api/song/:song_id/likes``` deletes a like from a song and removes from liked page.
