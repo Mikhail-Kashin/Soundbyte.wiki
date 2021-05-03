@@ -18,12 +18,14 @@
 ## ```/album/:albumId```
 * This page would display a specific album with songs in that specific album.
 
-## ```/playlist/:playlistId```
-* This page would display a specific playlist with all songs in the specified playlist.
+
 
 
 ***
 # Bonus
+
+## ```/playlist/:playlistId```
+* This page would display a specific playlist with all songs in the specified playlist.
 
 ## ```/liked```
 * This page would display all liked songs by current logged in users.
