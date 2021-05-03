@@ -10,22 +10,21 @@
 ***
 
 ## ```/song/:songId```
-* This page displays a specific song with player.
+* Plays selected song.
 
 ## ```/user/:userId```
-* This page would display users home page that will display all playlists.
+* This page would display users home page that will display all songs uploaded.
+
+
+
+***
+# Bonus
 
 ## ```/artist/:artistId```
 * This page would display a specific artist with all of that specific artists albums.
 
 ## ```/album/:albumId```
 * This page would display a specific album with songs in that specific album.
-
-
-
-
-***
-# Bonus
 
 ## ```/playlist/:playlistId```
 * This page would display a specific playlist with all songs in the specified playlist.
