@@ -4,15 +4,17 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Songs
 * ```GET /api/song/:id``` returns specific song based on Id.
+* ```post /api/song/:id`` uploads a specific song using AWS.
+
+
+*** 
+# Bonus
 
 ## Artists
 * ```GET /api/artist/:id``` returns specific artist based on Id.
 
 ## Albums
 * ```GET /api/album/:id``` returns specific album based on Id.
-
-*** 
-# Bonus
 
 ## Playlist
 * ```POST /api/playlist_songs``` adds a specific song to a playlist.
