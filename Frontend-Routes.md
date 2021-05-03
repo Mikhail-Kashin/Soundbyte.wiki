@@ -25,7 +25,7 @@
 ***
 # Bonus
 
-## ```/liked
+## ```/liked```
 * This page would display all liked songs by current logged in users.
 
 
