@@ -9,7 +9,10 @@
 * This page displays the sign-up form.
 ***
 
-## ```/users/:userId```
+## ```/song/:songId```
+* This page displays a specific song with player.
+
+## ```/user/:userId```
 * This page would display users home page that will display all playlists.
 
 ## ```/artist/:artistId```
