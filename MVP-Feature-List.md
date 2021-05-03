@@ -1,22 +1,28 @@
 # MVP Features
 
-### 1. Music Player
-  * Users are able to play music through the music player.
-  
-### 2. Search
-  * Users are able to use a search feature to look up songs.
+### 1. Upload Songs
+  * Users are able to upload songs through AWS. The home page will feature all songs uploaded by that user.
 
-### 3. Album
-  * Users are able to look up Albums and see and play all songs in that album.
+### 2. Music Player
+  * Users are able to play music uploaded through the music player.
 
-### 4. Artist
-  * Users are able to look up Artist and see an artist page that displays all albums by this artist.
-
+### 3. Explore Page
+  * Users are able to navigate to explore page that will show all songs uploaded by other users.
 
 ## Bonus Features
 
-### 1. Playlists 
+### 1. Likes
+  * Users are able to like songs and access a page to all liked songs.
+
+### 2. Album
+  * Users are able upload albums and update songs with the album name.
+
+### 3. Artist
+  * Users are able to create Artist and assign albums to artist and upload artist pictures.
+
+### 4. Playlists 
   * Users are able to create, edit and delete playlists.
 
-### 2. Likes
-  * Users are able to like songs and access a page to all liked songs.
+### 5. Search
+  * Users are able to use a search feature to look up song, album, or artist.
+
