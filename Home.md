@@ -7,3 +7,5 @@ Welcome to the Soundbyte wiki!
 [BackEnd](https://github.com/Mikhail-Kashin/Soundbyte/wiki/Backend-Routes)
 
 [Schema](https://github.com/Mikhail-Kashin/Soundbyte/wiki/Schema)
+
+[WireFrames](https://github.com/Mikhail-Kashin/Soundbyte/wiki/Wireframes)
