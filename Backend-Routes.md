@@ -1,10 +1,21 @@
 # Backend Routes
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 ***
+## Sign-up / Login
+* ```GET /api/users/signup``` return sign-up page.
+* ```POST /api/users/signup``` submits a Sign-up request.
+
+* ```GET /api/users/login``` returns login modal.
+* ```POST /api/users/login``` signs user in and redirects to splash page.
+* ```Delete /api/users/logout``` signs user out and redirects to login page.
+
+
+***
+
 
 ## Songs
 * ```GET /api/song/:id``` returns specific song based on Id.
-* ```post /api/song/:id``` uploads a specific song using AWS.
+* ```POST /api/song/:id``` uploads a specific song using AWS.
 
 
 *** 
