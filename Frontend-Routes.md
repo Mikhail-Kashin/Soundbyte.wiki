@@ -1,4 +1,9 @@
 # Frontend Routes
+
+## ```/```
+* This will be the home/splash page.
+* If logged in will display all songs uploaded and have functionality to listen to uploaded songs. Else it will redirect to ```/login```.
+
 ***
 
 ## ```/login```
