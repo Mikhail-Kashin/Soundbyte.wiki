@@ -1,6 +1,6 @@
 ## Welcome to the Soundbyte wiki!
 
-### Soundbyte is a music app inspired by Spotify and Soundcloud that focuses on providing a user a platform to upload and play songs. As well as share music with their friends!
+### Soundbyte is a music app inspired by Spotify and Soundcloud that focuses on providing users a platform to upload and play songs, as well as share music with their friends!
 
 
 ## Live Project
